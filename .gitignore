@@ -1,0 +1,9 @@
+.dart_tool/ 
+.idea/ 
+.vscode/ 
+build/ 
+ios/Pods/ 
+.packages 
+.flutter-plugins 
+.flutter-plugins-dependencies 
+.metadata 
